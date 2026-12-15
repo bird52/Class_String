@@ -1,0 +1,12 @@
+﻿# Visual Studio temporary files
+.vs/
+x64/
+Debug/
+Release/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+*.VC.db
+*.pdb
